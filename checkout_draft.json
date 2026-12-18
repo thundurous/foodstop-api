@@ -1,0 +1,6 @@
+{
+  "restaurantId": "rest_101",
+  "deliveryInstructions": "Leave with security guard at Gate 2",
+  "appliedCoupon": "ZOMATO50",
+  "leaveAtDoor": true
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "rest_101",
+    "name": "Punjabi Rasoi",
+    "cuisine": "North Indian",
+    "rating": 4.5,
+    "delivery_mins": 30,
+    "is_pure_veg": true,
+    "discount_tag": "50% OFF up to ₹100",
+    "price_for_two": 500.0,
+    "image_urls": [
+      "https://www.sodhatravel.com/hs-fs/hubfs/North%20India%20Food%20Collage.jpg?width=5120&name=North%20India%20Food%20Collage.jpg",
+      "https://i.ndtvimg.com/i/2015-01/625-chole-bhature_625x350_41420696838.jpg",
+      "https://i.ndtvimg.com/i/2015-06/samosa_625x350_51435293637.jpg",
+      "https://www.thespruceeats.com/thmb/5r-wAo87mYQhL8A9GV--L5U41aQ=/2048x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/5C052F23-4FC6-4E54-A3F9-461B278D67F1-5bb7a6dec9e77c00512beb5f.jpeg",
+      "https://holycowvegan.net/wp-content/uploads/2020/04/stuffed-kulcha-recipe.jpg",
+      "https://www.cookwithmanali.com/wp-content/uploads/2019/04/Restaurant-Style-Dal-Makhani-500x500.jpg"
+    ]
+  },
+  {
+    "id": "rest_102",
+    "name": "Beijing Wok & Dimsum",
+    "cuisine": "Chinese",
+    "rating": 4.3,
+    "delivery_mins": 35,
+    "is_pure_veg": false,
+    "discount_tag": "Flat ₹125 OFF",
+    "price_for_two": 600.0,
+    "image_urls": [
+      "https://images.chinahighlights.com/allpicture/2019/01/482fb1f829ce4e6496b94fea_894x596.jpg",
+      "https://images.chinahighlights.com/allpicture/2018/03/10725167158a4b8589bf3140_894x596.jpg",
+      "https://images.chinahighlights.com/allpicture/2019/11/7b3afb974d7946bbbe397f7c_894x670.jpg",
+      "https://images.chinahighlights.com/allpicture/2019/01/9b7159f6d89449d997eaa5ab_894x596.jpg",
+      "https://images.chinahighlights.com/allpicture/2019/11/c544b75a1c1c416da0cf885c_893x595.jpg",
+      "https://images.chinahighlights.com/allpicture/2019/11/a47d9323b7ae409ba96e628d_894x596.jpg"
+    ]
+  },
+  {
+    "id": "rest_103",
+    "name": "Olive & Za'atar Bistro",
+    "cuisine": "Mediterranean",
+    "rating": 4.6,
+    "delivery_mins": 40,
+    "is_pure_veg": false,
+    "discount_tag": null,
+    "price_for_two": 700.0,
+    "image_urls": [
+      "https://i.insider.com/5b33c37a1ae6621d008b499c?width=1100&format=jpeg&auto=webp.jpg",
+      "https://www.themediterraneandish.com/wp-content/uploads/2017/10/Mediterranean-Baked-Cod-Recipe-Lemon-Garlic-The-Mediterranean-Dish-1.jpg",
+      "https://www.themediterraneandish.com/wp-content/uploads/2016/01/Chicken-Shawarma-Recipe-The-Mediterranean-Dish-2.jpg",
+      "https://www.themediterraneandish.com/wp-content/uploads/2017/11/Moroccan-Vegtable-Tagine-Recipe-The-Mediterranean-Dish-3.jpg",
+      "https://www.themediterraneandish.com/wp-content/uploads/2015/04/Spanish-Seafood-Paella-Recipe-8.jpg",
+      "https://www.themediterraneandish.com/wp-content/uploads/2016/11/Spanakopita-Recipe-Greek-Spinach-Pie-The-Mediterranean-Dish-102.jpg"
+    ]
+  },
+  {
+    "id": "rest_104",
+    "name": "Dakshin Spice Kitchen",
+    "cuisine": "South Indian",
+    "rating": 4.4,
+    "delivery_mins": 25,
+    "is_pure_veg": false,
+    "discount_tag": "20% OFF on orders above ₹299",
+    "price_for_two": 550.0,
+    "image_urls": [
+      "https://d1ralsognjng37.cloudfront.net/beb747ee-4c92-44b5-bfc2-30dcd0cc3068.jpeg",
+      "https://i.ndtvimg.com/i/2017-08/chicken-chettinad_620x330_71504097664.jpg",
+      "https://i.ndtvimg.com/i/2017-08/masala-dosa_620x330_81504097859.jpg",
+      "https://i.ndtvimg.com/i/2017-08/meen-murringakka_620x350_81504097927.jpg",
+      "https://i.ndtvimg.com/i/2017-08/chicken-appam-stew_620x330_61504098013.jpg",
+      "https://i.ndtvimg.com/i/2017-08/hyderabadi-biryani_620x330_81504098074.jpg"
+    ]
+  },
+  {
+    "id": "rest_105",
+    "name": "La Trattoria Milano",
+    "cuisine": "Italian",
+    "rating": 4.2,
+    "delivery_mins": 38,
+    "is_pure_veg": false,
+    "discount_tag": "Free Margherita on ₹599+",
+    "price_for_two": 650.0,
+    "image_urls": [
+      "https://miro.medium.com/max/2560/1*bzKJWJihCCJ7EQnUdcSJwA.jpeg",
+      "https://simply-delicious-food.com/wp-content/uploads/2020/06/Grilled-Pizza-Margherita-3.jpg",
+      "https://www.bonappetour.com/assets/images/asset_pictures/1426576976-4881966.jpeg",
+      "https://www.bonappetour.com/blog/wp-content/uploads/2015/03/8433819403_2de9b11f7a_k.jpg",
+      "https://www.bonappetour.com/assets/images/asset_pictures/1426577420-5683406.jpeg",
+      "https://www.bonappetour.com/assets/images/asset_pictures/1426578233-7112060.jpeg"
+    ]
+  }
+]
